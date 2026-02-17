@@ -9,7 +9,7 @@ My name is Damir and I am a **ML engineer** interested in Large Language Models 
 - 💡 Always open to collaborating and interesting opportunities
 - ⚡ I am interested in LLM and Multimodal LLM projects
 
-Want to know even more? [Feel free to see my portfolio](https://github.com/SpeedFireF/SpeedFireF/blob/main/Resume2024.pdf)
+Want to know even more? [Feel free to see my portfolio](https://github.com/SpeedFireF/SpeedFireF/blob/main/Damir_Resume_2026_1.pdf)
 
 ## 💼 Skills
 
