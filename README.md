@@ -3,9 +3,9 @@
 Hello 👋
 
 My name is Damir and I am a **ML engineer** interested in Large Language Models and Computer Vision tasks. Also I love to participate in different hackathons as captain and ML engineer. Here little "About me":
-- 🏢 I am currently working as a **Machine Learning** at Diginavis
-- 🎓 Bachelor 4-rd year student from [Innopolis University](https://innopolis.university/)
-- 🏡 Lives in Innopolis/Kazan, Russia and Almaty, Kazakhstan
+- 🏢 I am currently working as a **Machine Learning Engineer** at Yandex
+- 🎓 Finished my bachelor degree at [Innopolis University](https://innopolis.university/)
+- 🏡 Live in Moscow, Russia and Almaty, Kazakhstan
 - 💡 Always open to collaborating and interesting opportunities
 - ⚡ I am interested in LLM and Multimodal LLM projects
 
