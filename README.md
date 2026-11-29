@@ -1,6 +1,6 @@
 ![Header](assets/github-header-image_final.png)
 
-Hello
+Hello 👋
 
 My name is Damir and I am a **ML engineer** interested in Large Language Models and Banking scoring tasks. Also I love to participate in different hackathons as ML engineer. Here something "About me":
 - I was working as a **Machine Learning Engineer** at Yandex.
@@ -11,7 +11,7 @@ My name is Damir and I am a **ML engineer** interested in Large Language Models 
 
 Want to know even more? [Feel free to see my portfolio](https://github.com/SpeedFireF/SpeedFireF/blob/main/Damir_Resume_2026_winter.pdf)
 
-## =Skills
+## 💼 Skills
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) 
@@ -23,11 +23,11 @@ Want to know even more? [Feel free to see my portfolio](https://github.com/Speed
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-%23ffffff.svg?style=for-the-badge&logoColor=black)
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
-## =Blog Posts
+## 📝 Blog Posts
 
 - [Games Recommender System using LightFM on Steam Dataset](https://medium.com/@speedfirefox1/games-recommender-system-using-lightfm-on-steam-dataset-76b05de4c187)
 
-## =Connect:
+## ☕ Connect:
 Telegram: [@speedfiref](https://t.me/SpeedFireF)
 
 Email: [speedfirefox1@gmail.com](mailto:speedfirefox1@gmail.com) 
